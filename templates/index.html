@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dea Afrizal | Flask Python Web Project</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1 class="headline_news">Top Headline Terkini</h1>
+    <div class="news">
+        <div>
+            <label>from kompas:</label>
+            <p>{{ detik }}</p>   
+        </div>
+        <div>
+            <label>from detik:</label>
+            <p>{{ tribun }}</p>   
+        </div>
+        <div>
+            <label>from tribun:</label>
+            <p>{{ kompas }}</p>
+        </div>
+    </div>
+    <footer>
+        <a href="/usia">Hitung Usia App</a>
+    </footer>
+</body>
+</html>
